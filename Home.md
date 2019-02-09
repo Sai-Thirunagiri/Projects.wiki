@@ -25,6 +25,7 @@ Containers provide a consistent, isolated execution environment for applications
 **Serverless computing:**
 Serverless computing let us run application code without creating, configuring, or maintaining a server. Serverless computing enables us to focus solely on how our application behaves. It's ideal for automation tasks. For example, we can build a serverless process that automatically sends an email confirmation after a customer makes an online purchase.
 
+### Storage
 Most devices read and/or write data. Here are some examples:
 
 * Retrieving weather information
