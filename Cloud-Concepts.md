@@ -1,5 +1,4 @@
-# Cloud Concepts
-## Introduction to cloud computing
+# Introduction to cloud computing
 Cloud computing is nothing but renting computing resources, like storage space or CPU cycles, on another company's computers. We only pay for our usage. The company providing these services is referred to as a cloud provider, for example, Microsoft, Amazon, and Google. The cloud provider is responsible for the physical hardware required to execute our work, and for keeping it up-to-date. 
 Some of the computing services offered by the cloud provider:
 
