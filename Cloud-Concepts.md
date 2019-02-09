@@ -38,4 +38,4 @@ Cloud providers typically offer services that can handle all of these types of d
 **Summary:**
 Based on Business needs and requirements. Cloud computing is flexible and cost-efficient, which can be beneficial to every business, whether it's a small start-up or a large enterprise.
 
-[Cloud computing benefits](https://github.com/Sai-Thirunagiri/Projects/wiki/Benefits-of-cloud-computing)
+[Cloud concepts and its benifits](https://github.com/Sai-Thirunagiri/Projects.wiki.git)
