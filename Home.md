@@ -15,11 +15,11 @@ The goal of cloud computing is to make running a business easier and more effici
 We need to have a basic understanding of some of the services it provides.Two most common services that all cloud providers offer – _**compute power**_ _**and storage**_.
 
 ### Compute power
-We're using compute power every day, sending an email, browsing a website, or even checking the weather on our mobile device, there's hardware doing computer processing work behind the scenes.
+We're using computer power every day, sending an email, browsing a website, or even checking the weather on our mobile device, there's hardware doing computer processing work behind the scenes.
 
-When we build solutions using cloud computing, we can choose how you want work to be done based on our resources and needs. For example, if we want to have more control and responsibility over maintenance, we could create a virtual machine (VM). A VM is an emulation of a computer operating system and hardware that appears to the user like a physical computer running Windows or Linux. With the cloud, we can have a VM ready within minutes, not days or weeks.
+When we build solutions using cloud computing, we can choose how you want to work to be done based on our resources and needs. For example, if we want to have more control and responsibility for maintenance, we could create a virtual machine (VM). A VM is an emulation of a computer operating system and hardware that appears to the user like a physical computer running Windows or Linux. With the cloud, we can have a VM ready within minutes, not days or weeks.
 
-**containers:**
+**Containers:**
 Containers provide a consistent, isolated execution environment for applications. The open-source project, Docker, is one of the leading platforms for managing containers. Docker containers provide an efficient, lightweight approach to application deployment because they allow different components of the application to be deployed independently into different containers. Multiple containers can reside on a single machine, and containers can be moved between machines. The portability of the container makes it easy for applications to be deployed in multiple environments, either on-premises or in the cloud, often with no changes to the application.
 
 **serverless computing:**
@@ -35,6 +35,6 @@ In all of these cases, data is either read (like the weather) or written (like t
 
 Cloud providers typically offer services that can handle all of these types of data. For example, if we wanted to store text, we could use a file on disk or we could take a more structured approach like using a relational database.
 
-Summary
-Every business has different needs and requirements. Cloud computing is flexible and cost-efficient, which can be beneficial to every business, whether it's a small start-up or a large enterprise.
+**Summary:**
+Based on Business needs and requirements. Cloud computing is flexible and cost-efficient, which can be beneficial to every business, whether it's a small start-up or a large enterprise.
 
