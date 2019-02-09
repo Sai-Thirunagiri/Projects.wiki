@@ -29,7 +29,7 @@ Scaling can be done manually or automatically based on specific triggers such as
 
 As our workload changes due to a spike or drop in demand, a cloud computing system can compensate by automatically adding or removing resources.
 
-For example, imagine our website is featured in a news article, which leads to a spike in traffic overnight. Since the cloud is elastic, it automatically allocates more computing resources to handle the increased traffic. When the traffic begins to settle, the cloud notices it has too many resources allocated and begins to remove them so you don’t waste any money.
+For example, imagine our website is featured in a news article, which leads to a spike in traffic overnight. Since the cloud is elastic, it automatically allocates more computing resources to handle the increased traffic. When the traffic begins to settle, the cloud notices it has too many resources allocated and begins to remove them so we don’t waste any money.
 
 Another example is if we are running an application used by employees, we can have the cloud automatically add resources for the core hours during which most people access the application, and remove the resources at the usual end of the day.
 
