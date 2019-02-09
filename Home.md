@@ -22,7 +22,7 @@ When we build solutions using cloud computing, we can choose how you want to wor
 **Containers:**
 Containers provide a consistent, isolated execution environment for applications. The open-source project, Docker, is one of the leading platforms for managing containers. Docker containers provide an efficient, lightweight approach to application deployment because they allow different components of the application to be deployed independently into different containers. Multiple containers can reside on a single machine, and containers can be moved between machines. The portability of the container makes it easy for applications to be deployed in multiple environments, either on-premises or in the cloud, often with no changes to the application.
 
-**serverless computing:**
+**Serverless computing:**
 Serverless computing let us run application code without creating, configuring, or maintaining a server. Serverless computing enables us to focus solely on how our application behaves. It's ideal for automation tasks. For example, we can build a serverless process that automatically sends an email confirmation after a customer makes an online purchase.
 
 Most devices read and/or write data. Here are some examples:
